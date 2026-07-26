@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Build outputs
+dist/
+build/
+out/
+.next/
+.turbo/
+
+# Vercel
+.vercel/
+
+# Misc
+.DS_Store
+*.log
+*.tsbuildinfo
